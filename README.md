@@ -1,3 +1,7 @@
+<p align="center"><img src="white-dragon.svg" width="96" alt="White Dragon"></p>
+
+> **White Dragon edition** of [PavelDoGreat/WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation). Original LICENSE and credits retained.
+
 # WebGL Fluid Simulation
 
 [Play here](https://paveldogreat.github.io/WebGL-Fluid-Simulation/)
